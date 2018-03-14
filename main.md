@@ -61,6 +61,9 @@ Control is only available for authenticated users. For other web page visitors t
 
 ### Hardware components
 * Raspberry Pi
+![rpi.png](https://github.com/butyi/nograd/blob/master/images/rpi.png)
+* Temperature sensor
+![temp_sensor.png](https://github.com/butyi/nograd/blob/master/images/temp_sensor.png)
 * IO module (with MCP23017)
 * Bistable relay board
 ![bistable_relay_board.png](https://github.com/butyi/nograd/blob/master/images/bistable_relay_board.png)
@@ -68,6 +71,7 @@ Control is only available for authenticated users. For other web page visitors t
 ![ups.png](https://github.com/butyi/nograd/blob/master/images/ups.png)
 * Lithium battery
 * High current relay for heater
+![high_current_relay.png](https://github.com/butyi/nograd/blob/master/images/high_current_relay.png)
 * 5V power supply for sense heater state
 ![power_supply_board.png](https://github.com/butyi/nograd/blob/master/images/power_supply_board.png)
 
