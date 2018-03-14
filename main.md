@@ -53,7 +53,13 @@ User action for temperature is stored in MySQL database only. Heater control run
 
 User actions for lamps has immediate effect to make pulse by pulse.php.
 
-Control is only available for authenticated users. For other web page visitors the current outside temperature and its statistic is visible.
+Control is only available for authenticated users. 
+
+![screenshot_01.png](https://github.com/butyi/nograd/blob/master/images/screenshot_01.png)
+
+For other web page visitors the current outside temperature and its statistic is visible.
+
+![screenshot_02.png](https://github.com/butyi/nograd/blob/master/images/screenshot_02.png)
 
 ## Components
 
