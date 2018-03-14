@@ -69,6 +69,8 @@ Control is only available for authenticated users. For other web page visitors t
 
 * IO module (with MCP23017)
 
+![images/io_board.png](https://github.com/butyi/nograd/blob/master/images/io_board.png)
+
 * Bistable relay board
 
 ![bistable_relay_board.png](https://github.com/butyi/nograd/blob/master/images/bistable_relay_board.png)
