@@ -1,5 +1,3 @@
-# Nógrád
-
 ## Introduction
 
 Nógrád is a small village in Hungary. I had inherited a weekend house here, I have renovated, and since Raspberry Pi is already born, it is a must, to used it to supervising and remote control the house. So, this is a small smart home project based on PHP.
