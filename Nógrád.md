@@ -34,9 +34,15 @@ To be the heater control safe (RQ7), both unintended on and unintended off shall
 
 For light control (RQ4), bistable relay was used. This relay can change its state by a pulse. The hard wired wall switch pulse and smart system pulse are connected parallel. When smart system does not operate, wall switch can give the pulse to control lights properly (RQ8).
 
+![bistable_relay_board.png](https://github.com/butyi/nograd/blob/master/images/bistable_relay_board.png)
+
 Smart system ECU is powered by an 5V UPS board with a mobile battery (RQ9). Charged battery allows hours of operation for Raspberry Pi.
 
+![ups.png](https://github.com/butyi/nograd/blob/master/images/ups.png)
+
 Heater state is checked by a 230V~ digital input. The cheapest solution was to order an 5V 2A power supply board. :-)
+
+![power_supply_board.png](https://github.com/butyi/nograd/blob/master/images/power_supply_board.png)
 
 ## Software design
 
